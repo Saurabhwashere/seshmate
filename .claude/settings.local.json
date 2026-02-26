@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node /Users/saurabhsingh/Desktop/sessionMate/node_modules/typescript/lib/tsc.js --noEmit 2>&1)",
+      "Bash(npm run build 2>&1 | tail -20)",
+      "Bash(npm install next-themes 2>&1 | tail -5)"
+    ]
+  }
+}
